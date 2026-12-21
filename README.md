@@ -29,4 +29,4 @@
 - `icon.svg` — иконка проекта.
   
 ## Ссылки
-[презентация]()
+[презентация](https://docs.google.com/presentation/d/10CKy1ycxNlG59isX2sb0VMYFSpwaRdQSTUd9t1TZbq0/edit?usp=drive_link)
